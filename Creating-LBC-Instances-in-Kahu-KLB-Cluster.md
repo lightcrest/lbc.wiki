@@ -3,7 +3,9 @@
 
 0. Ideally you are logged into IPMI just in case you need to roll back. To get the current IPMI address, run the following:
 
+```
 ipmitool lan print
+```
 
 1. Verify VLAN ID is in tag list in `/etc/network/interfaces` on all KLB hypervisors. If it is not, add and update manually on each hypervisor with the command:
 
